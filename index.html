@@ -4,53 +4,62 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Papan catur</title>
-    <style>
-        .wrapper {
-            display: block;
-            justify-self: center;
-            margin-bottom: 50px;
-        }
-        .wrapper .title {
-            margin-top: 35px;
-            display: block;
-            font-size: 45px;
-            text-align: center;
-            font-family: Arial, Helvetica, sans-serif;
-        }
-        .wrapper .chess-board {
-            width: fit-content;
-            height: fit-content;
-            margin-top: 50px;
-            background-color: rgb(120, 75, 22);
-            padding: 2px;
-        }
-
-         .wrapper .chess-board .row{
-            display: block;
-            width: 100%;
-        }
-
-        .row .floor{
-            display: inline-block;
-            width: 5rem;
-            height: 5rem;
-        }
-
-        .row .floor-black {
-         background-color: black;
-        }
-
-        .row .floor-white {
-         background-color: white;
-        }
-
-    </style>
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
     <div class="wrapper">
         <h1 class="title">Papan Catur</h1>
-        <div class="chess-board">
-            <div class="row">
+        <div>
+            <div class="chess-board">
+                <div class="row">
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                     <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                      <div class="floor floor-white"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
                 <div class="floor floor-black"></div>
                 <div class="floor floor-white"></div>
                 <div class="floor floor-black"></div>
@@ -59,76 +68,15 @@
                 <div class="floor floor-white"></div>
                 <div class="floor floor-black"></div>
                 <div class="floor floor-white"></div>
-            </div>
-            <div class="row">
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-            </div>
-            <div class="row">
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-            </div>
-            <div class="row">
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                 <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-            </div>
-            <div class="row">
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                  <div class="floor floor-white"></div>
-            </div>
-            <div class="row">
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-            </div>
-            <div class="row">
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-            </div>
-            <div class="row">
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
-                <div class="floor floor-white"></div>
-                <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                    <div class="floor floor-white"></div>
+                    <div class="floor floor-black"></div>
+                </div>
             </div>
         </div>
     </div>

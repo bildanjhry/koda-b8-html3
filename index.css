@@ -1,0 +1,47 @@
+.wrapper {
+    display: block;
+    justify-self: center;
+    margin-bottom: 50px;
+}
+.wrapper .title {
+    margin-top: 35px;
+    display: block;
+    font-size: 45px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.wrapper .chess-board {
+    width: fit-content;
+    height: fit-content;
+    background-color: rgb(120, 75, 22);
+    padding: 10px;
+}
+
+.wrapper > div{
+    width: fit-content; 
+    height: fit-content; 
+    background-color: rgb(109, 68, 21); 
+    padding: 15px;
+}
+
+.wrapper > .chess-board > .row {
+    width: 100%;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: repeat(8, 5rem);
+    gap: 0px;
+}
+
+.floor{
+    height: 5rem;
+}
+
+.floor-black {
+    background-color: rgb(0, 0, 0);
+}
+
+.floor-white {
+    background-color: rgb(233, 222, 208);
+}
